@@ -1,0 +1,16 @@
+{
+  "name": "college-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack College Management System with Student, Staff, and Admin portals",
+  "private": true,
+  "scripts": {
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "setup": "npm run install:all && cd backend && node initDb.js",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "start:backend": "cd backend && npm start",
+    "init-db": "cd backend && node initDb.js"
+  }
+}
